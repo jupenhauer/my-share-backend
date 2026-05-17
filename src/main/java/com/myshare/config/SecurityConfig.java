@@ -29,6 +29,8 @@ public class SecurityConfig {
                 .requestMatchers("/api/auth/**").permitAll()
                 .requestMatchers("/api/health").permitAll()
                 .requestMatchers("/api/resources", "/api/resources/**").permitAll()
+                .requestMatchers("/api/categories").permitAll()
+                .requestMatchers("/api/vip/plans").permitAll()
                 .requestMatchers("/api/admin/**").hasRole("ADMIN")
                 .anyRequest().authenticated()
             )
