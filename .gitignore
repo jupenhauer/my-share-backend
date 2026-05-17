@@ -1,0 +1,32 @@
+# Dependencies
+target/
+node_modules/
+
+# Build
+dist/
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+*.local
+
+# OS
+.DS_Store
+
+# Java
+*.class
+*.jar
+*.war
+
+# Maven
+.mvn/
